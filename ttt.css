@@ -1,0 +1,65 @@
+
+/* <!-- tic tac toe --> */
+* {
+  margin: 0;
+  padding: 0;
+}
+.containereg21 {
+  height: 100vh;
+  width: 100vw;
+  background-color: cadetblue;
+  color: white;
+  text-align: center;
+}
+.boxeg21 {
+  display: flex;
+  justify-content: space-between;
+}
+.spanplayers {
+  height: 55px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 0 10px white;
+  border-radius: 5px;
+  margin: 10px;
+  padding-top: 10px;
+  box-sizing: border-box;
+  font-size: 25px;
+}
+.boxeg22 {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  grid-template-rows: repeat(3, 150px);
+  justify-content: center;
+  grid-gap: 2px;
+}
+.box221 {
+  border: 3px solid white;
+  font-size: 120px;
+  text-shadow: 0 0 5px black;
+}
+.box221:hover{
+    background-color: rgba(240, 248, 255, 0.178);
+}
+ .boxeg231 {
+  text-align: center;
+} 
+.boxeg231 button {
+  height: 40px;
+  width: 100px;
+  border-radius: 5px;
+  border: none;
+  background-color: honeydew;
+  color: cadetblue;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.6s;
+  margin-top: 40px;
+}
+.boxeg231 label {
+  font-size: 40px;
+}
+.boxeg231 button:hover {
+  transform: scale(0.97);
+}
+   
